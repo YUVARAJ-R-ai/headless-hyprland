@@ -8,7 +8,7 @@
     pkgs = nixpkgs.legacyPackages.x86_64-linux;
   in {
     packages.x86_64-linux.default = pkgs.writeShellApplication {
-      name = "hidden-desktop";
+      name = "headless-hyprland";
       runtimeInputs = [
         pkgs.hyprland
         pkgs.dbus

@@ -1,4 +1,4 @@
-# Hidden Desktop
+# Headless Hyprland
 
 Starts a real Hyprland desktop that nobody sees, does what you tell it, and takes pictures. For testing bars, docks, lock screens and setups without touching your own screen.
 
